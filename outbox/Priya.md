@@ -1,4 +1,4 @@
 ## 2026-09-21
 
-Hi Priya, here's the litellm workaround writeup I promised — it covers how to sidestep the custom-provider crash so you can reproduce the dedup bug. Let me know if anything's unclear or if you hit issues applying it. Still tracking down the upstream instructor issue link, will ping you the moment I find it.
+Hi Priya, as promised — here's the writeup on using litellm's custom-provider mechanism to dodge the anthropic_tools/openai mode crash, which should unblock the memory dedup bug you hit Tuesday. Let me know if you can reproduce it with this workaround. Still watching for the upstream instructor issue link and will ping you if I find it.
 
